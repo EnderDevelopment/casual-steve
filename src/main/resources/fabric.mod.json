@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "steve_outfit",
+  "version": "1.0.0",
+  "name": "Steve Outfit Skin",
+  "description": "Steve skin: white long-sleeve shirt, loose black tie, baggy light blue pants.",
+  "authors": ["EnderDevelopment"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.enderdevelopment.steveoutfit.SteveOutfitMod"]
+  }
+}

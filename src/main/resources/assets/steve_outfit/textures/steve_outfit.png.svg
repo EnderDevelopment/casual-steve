@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- Background transparent -->
+
+  <!-- ================= HEAD base (8,0 32x16) ================= -->
+  <!-- whole head block painted: sides, top, bottom -->
+  <rect x="8" y="0" width="32" height="16" fill="#a2764e"/>
+  <!-- hair on top face (8,0)-(16,8) and back (24,8)-(32,16) -->
+  <rect x="8" y="0" width="16" height="8" fill="#3b2d1e"/>
+  <rect x="24" y="8" width="8" height="8" fill="#3b2d1e"/>
+  <!-- bottom face (16,8)-(24,16) -->
+  <rect x="16" y="8" width="8" height="8" fill="#b07a52"/>
+  <!-- front face (8,8)-(16,16): skin -->
+  <rect x="8" y="8" width="8" height="8" fill="#b07a52"/>
+  <!-- eyes -->
+  <rect x="9" y="11" width="2" height="1" fill="#ffffff"/>
+  <rect x="10" y="11" width="1" height="1" fill="#3d3df5"/>
+  <rect x="13" y="11" width="2" height="1" fill="#ffffff"/>
+  <rect x="13" y="11" width="1" height="1" fill="#3d3df5"/>
+  <!-- nose -->
+  <rect x="11" y="12" width="2" height="1" fill="#8a5a3a"/>
+  <!-- mouth -->
+  <rect x="10" y="14" width="4" height="1" fill="#7a4a30"/>
+  <!-- side hair strips on front face top edge -->
+  <rect x="8" y="8" width="8" height="1" fill="#3b2d1e"/>
+
+  <!-- ================= HAT layer (40,0) ================= -->
+  <!-- hair overlay for volume -->
+  <rect x="40" y="0" width="32" height="16" fill="#3b2d1e" opacity="0"/>
+
+  <!-- ================= BODY front (20,16)-(28,32), 8 wide 12 tall ================= -->
+  <rect x="20" y="16" width="8" height="12" fill="#f2f2f2"/>
+  <!-- shirt shading -->
+  <rect x="20" y="16" width="1" height="12" fill="#d9d9d9"/>
+  <rect x="27" y="16" width="1" height="12" fill="#d9d9d9"/>
+  <!-- collar -->
+  <rect x="23" y="16" width="2" height="1" fill="#dddddd"/>
+  <!-- loose black tie: knot + long tapered blade -->
+  <rect x="23" y="17" width="2" height="2" fill="#1a1a1a"/>
+  <rect x="23" y="19" width="2" height="2" fill="#1a1a1a"/>
+  <rect x="23" y="21" width="2" height="2" fill="#2a2a2a"/>
+  <rect x="23" y="23" width="2" height="1" fill="#2a2a2a"/>
+  <rect x="23" y="24" width="1" height="1" fill="#2a2a2a"/>
+  <!-- loose tie slightly crooked tip -->
+  <rect x="24" y="24" width="1" height="1" fill="#2a2a2a"/>
+  <!-- shirt placket hint -->
+  <rect x="22" y="16" width="1" height="12" fill="#e6e6e6"/>
+  <rect x="26" y="16" width="1" height="12" fill="#e6e6e6"/>
+
+  <!-- ================= BODY back (32,16)-(40,32) ================= -->
+  <rect x="32" y="16" width="8" height="12" fill="#eaeaea"/>
+  <rect x="32" y="16" width="1" height="12" fill="#d9d9d9"/>
+  <rect x="39" y="16" width="1" height="12" fill="#d9d9d9"/>
+  <!-- body top face (28,16)-(36,20) -->
+  <rect x="28" y="16" width="8" height="4" fill="#e0e0e0"/>
+  <rect x="31" y="17" width="2" height="2" fill="#1a1a1a"/>
+  <!-- body bottom face (28,20)-(36,24) -->
+  <rect x="28" y="20" width="8" height="4" fill="#dcdcdc"/>
+
+  <!-- ================= RIGHT ARM (40,16) 4x12 ================= -->
+  <rect x="40" y="16" width="16" height="12" fill="#f2f2f2"/>
+  <!-- front (44,20)-(48,32) -->
+  <rect x="44" y="20" width="4" height="8" fill="#f2f2f2"/>
+  <!-- top (44,16)-(48,20) -->
+  <rect x="44" y="16" width="4" height="4" fill="#e8e8e8"/>
+  <!-- bottom (48,16)-(52,20): hand skin -->
+  <rect x="48" y="16" width="4" height="4" fill="#b07a52"/>
+  <!-- long white sleeves cover the whole arm: sides painted white -->
+  <rect x="40" y="20" width="4" height="8" fill="#f2f2f2"/>
+  <rect x="52" y="20" width="4" height="8" fill="#f2f2f2"/>
+  <rect x="48" y="20" width="4" height="8" fill="#eaeaea"/>
+  <!-- back (52,16)-(56,28) -->
+  <rect x="52" y="16" width="4" height="12" fill="#f2f2f2"/>
+  <!-- sleeve cuff shading near hands -->
+  <rect x="44" y="26" width="4" height="1" fill="#d9d9d9"/>
+  <rect x="52" y="26" width="4" height="1" fill="#d9d9d9"/>
+  <rect x="40" y="26" width="4" height="1" fill="#d9d9d9"/>
+  <rect x="48" y="26" width="4" height="1" fill="#d9d9d9"/>
+  <!-- hand skin visible on arm bottom faces -->
+  <rect x="56" y="16" width="4" height="4" fill="#b07a52"/>
+
+  <!-- ================= LEFT ARM (32,48) 16x16 wide area, arms 4x12 ================= -->
+  <!-- front (36,52)-(40,64) -->
+  <rect x="36" y="52" width="4" height="12" fill="#f2f2f2"/>
+  <!-- cuff shading -->
+  <rect x="36" y="61" width="4" height="1" fill="#d9d9d9"/>
+  <!-- top (36,48)-(40,52) -->
+  <rect x="36" y="48" width="4" height="4" fill="#e8e8e8"/>
+  <!-- bottom (40,48)-(44,52): hand skin -->
+  <rect x="40" y="48" width="4" height="4" fill="#b07a52"/>
+  <!-- sides -->
+  <rect x="32" y="52" width="4" height="12" fill="#f2f2f2"/>
+  <rect x="44" y="52" width="4" height="12" fill="#f2f2f2"/>
+  <rect x="40" y="52" width="4" height="12" fill="#eaeaea"/>
+  <!-- back (44,48)-(48,60) -->
+  <rect x="44" y="48" width="4" height="12" fill="#f2f2f2"/>
+
+  <!-- ================= RIGHT LEG (0,16) 4x12 ================= -->
+  <!-- front (4,20)-(8,32): baggy light blue pants -->
+  <rect x="4" y="20" width="4" height="12" fill="#9ec7e8"/>
+  <!-- top (4,16)-(8,20) -->
+  <rect x="4" y="16" width="4" height="4" fill="#8fbcdd"/>
+  <!-- baggy folds shading -->
+  <rect x="4" y="23" width="4" height="1" fill="#8ab2d0"/>
+  <rect x="4" y="28" width="4" height="1" fill="#8ab2d0"/>
+  <!-- shoe on bottom (8,16)-(12,20) and lower front rows -->
+  <rect x="4" y="30" width="4" height="2" fill="#4a4a4a"/>
+  <rect x="8" y="16" width="4" height="4" fill="#3a3a3a"/>
+  <!-- back (12,16)-(16,28) -->
+  <rect x="12" y="16" width="4" height="12" fill="#9ec7e8"/>
+  <!-- sides -->
+  <rect x="0" y="20" width="4" height="12" fill="#93bede"/>
+  <rect x="16" y="20" width="4" height="12" fill="#93bede"/>
+
+  <!-- ================= LEFT LEG (16,48) ================= -->
+  <!-- front (20,52)-(24,64) -->
+  <rect x="20" y="52" width="4" height="12" fill="#9ec7e8"/>
+  <rect x="20" y="55" width="4" height="1" fill="#8ab2d0"/>
+  <rect x="20" y="60" width="4" height="1" fill="#8ab2d0"/>
+  <rect x="20" y="62" width="4" height="2" fill="#4a4a4a"/>
+  <!-- top (20,48)-(24,52) -->
+  <rect x="20" y="48" width="4" height="4" fill="#8fbcdd"/>
+  <!-- bottom (24,48)-(28,52) shoe sole -->
+  <rect x="24" y="48" width="4" height="4" fill="#3a3a3a"/>
+  <!-- back (28,48)-(32,60) -->
+  <rect x="28" y="48" width="4" height="12" fill="#9ec7e8"/>
+  <!-- sides -->
+  <rect x="16" y="52" width="4" height="12" fill="#93bede"/>
+  <rect x="32" y="52" width="4" height="12" fill="#93bede"/>
+</svg>
